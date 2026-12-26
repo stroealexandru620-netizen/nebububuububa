@@ -23341,7 +23341,7 @@ local function directEntry(...)
         sharedSlot1_90.current = sharedSlot1_89.current
         sharedSlot1_89.current = sharedSlot1_89.current.CreateWindow
         sharedSlot1_91.current = {}
-        sharedSlot1_91.current.Title = "@agtvoff on tt /nebu"
+        sharedSlot1_91.current.Title = "UE cracked from c6ndg >:)"
         sharedSlot1_91.current.Version = "Rivals"
         sharedSlot1_91.current.Center = true
         sharedSlot1_92.current = getfenv().SILENT
